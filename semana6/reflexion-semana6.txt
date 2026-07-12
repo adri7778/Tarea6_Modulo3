@@ -1,0 +1,9 @@
+Cuando las plataformas tecnológicas reciben información de forma estructurada,
+como mediante formularios con campos específicos en lugar de texto libre, pueden
+procesar, organizar y clasificar los datos automáticamente. 
+Esto permite que los reportes ciudadanos se filtren y prioricen sin necesidad de una revisión manual exhaustiva,
+acelerando drásticamente el tiempo de respuesta institucional ante incidentes o problemas comunitarios. 
+Además, la estructura garantiza que se recolecten los datos esenciales desde el primer momento (como coordenadas precisas, 
+tipo de avería o descripción clara), evitando ambigüedades o reportes incompletos. 
+Finalmente, estos datos estandarizados facilitan la creación de métricas, estadísticas y mapas de calor fiables, 
+herramientas clave para que las entidades analicen tendencias a largo plazo y tomen mejores decisiones basadas en evidencia.
